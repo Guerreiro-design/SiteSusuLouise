@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.header1{
+    height: 100%;
+    width: 22%;
+    padding-top: 45px;
+    padding-bottom: 45px;
+    padding-left: 105px;
+    padding-right: 3em;
+    position: fixed;
+    text-align: center;
+}
+
+.redonda{
+    background-image: url(IMGs/HomeIMGs/Carinha.jpg);
+    width: 160px;
+    height: 160px;
+    border-radius: 100%;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.IMGredonda{
+    width: 160px;
+    height: 160px;
+}
+.LouieSmith{
+    text-decoration: none;
+    color: black;
+    display: block;
+}
+.Sem-Bola{
+ padding: 0;
+}
+.Sem-Bola >li{
+   list-style: none;
+}
+.Home{
+    text-decoration: none;
+    color: black;
+}
+.DivHome{
+    width: 39.11px;
+    margin-left: 42.5%;
+}
+.Collection{
+    text-decoration: none;
+    color: black;
+}
+.About-Me{
+    text-decoration: none;
+    color: black;
+}
+.My-Services{
+    text-decoration: none;
+    color: black;
+}
+.Blog{
+    text-decoration: none;
+    color: black;
+}
+.Contact{
+    text-decoration: none;
+    color: black;
+}
+.Section1{
+    background-color: #ccb78f;
+    margin-left:22%;
+    height: 32vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 0% 10%;
+}
+.Coleçãodfotos{
+    margin-left: 18%;
+    width: 85%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 2% 0%;
+}
+.Coleçãodfotos>div{
+    position: relative;
+    flex-basis: 30%;
+    max-width: 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 250px;
+    margin: 10px;
+}
+.Coleçãodfotos>div>div{
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    opacity: 0;
+}
+.Coleçãodfotos>div>div h2{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+.Coleçãodfotos>div>div p{
+    font-size: 12px;
+}
+.Coleçãodfotos>div::before{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.Coleçãodfotos>div:hover::before{
+    opacity: 1;
+}
+.imagens{
+    display: flex;
+    flex-wrap: wrap;
+}
+.imagens>div{
+    height: 200px;
+    width: 200px;
+    background-image: url(../img/shared/image_1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Coleçãodfotos>div:hover>div{opacity: 1;}
+.imagem-MuieToca{background-image: url(IMGs/CollectionIMGs/Muie-de-toca.jpg);}
+.imagem-MuieVermelho{background-image: url(IMGs/CollectionIMGs/Muie-vermehoSol.jpg);}
+.imagem-MuieTocaNeve{background-image: url(IMGs/CollectionIMGs/Muie-toca-neve.jpg);}
+.imagem-MueiDeitada{background-image: url(IMGs/CollectionIMGs/Muie-deitada.jpg);}
+.imagem-MueiSentada{background-image: url(IMGs/CollectionIMGs/Muie-sentada.jpg);}
+.imagem-MueiCidade{background-image: url(IMGs/CollectionIMGs/Muie-cidade.jpg);}
+.imagem-MuieParapeito{background-image: url(IMGs/CollectionIMGs/Muie-Parapeito.jpg);}
+.imagem-MuiePiscina{background-image: url(IMGs/CollectionIMGs/Muie-Piscina.jpg);}
+.imagem-MuieEstranha{background-image: url(IMGs/CollectionIMGs/Muie-Estranha.jpg);}
+.imagem-MuieVestido{background-image: url(IMGs/CollectionIMGs/Muie-Vestido.jpg);}
+.imagem-MueiSentadaVermelho{background-image: url(IMGs/CollectionIMGs/Muie-SendatadaVermelho.jpg);}
+.imagem-MuieUltima{background-image: url(IMGs/CollectionIMGs/Muie-Ultima.jpg);}
+.Section3{
+    margin-left: 25%;
+    width: 75%;
+    padding: 6em 0;
+    background-color: #242423;
+}
+.Titulo{
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    padding-left: 100px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.Titulo>p{
+    font-family: "Poppins";
+    margin: 20px 0;
+    font-size: 16px;
+    padding-left: 120px;
+    color: white;
+    width: 30%;
+ 
+}
+
+.IMGs{
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 52px 30px;
+}
+.Muie-Toca{
+    background-image: url(IMGs/HomeIMGs/Muie-de-toca.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Vermelho{
+    background-image: url(IMGs/HomeIMGs/Muie-vermehoSol.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-TocaNeve{
+    background-image: url(IMGs/HomeIMGs/Muie-toca-neve.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Deitada{
+    background-image: url(IMGs/HomeIMGs/Muie-deitada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Sentada{
+    background-image: url(IMGs/HomeIMGs/Muie-sentada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.Muie-SentadaCD{
+    background-image: url(IMGs/HomeIMGs/Muie-sentada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.Meses{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+.Meses>li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+     font-family: "Montserrat";
+    color:#ffffff80;
+}
+.Meses span{
+     display: inline-block;
+     color: #FFFFFF;
+     padding-left: 15vh;
+}
+.Meses>hr{
+    margin-bottom: 1%;
+    margin-top: 1%;
+    opacity: 33%;
+}
+#resto { 
+width: 30%;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+#resto>p { 
+    margin: 20px 0;
+}
+.Copyright{
+    color:#ffffff80;
+}

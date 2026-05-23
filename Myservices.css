@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header1{
+    height: 100%;
+    width: 22%;
+    padding-top: 45px;
+    padding-bottom: 45px;
+    padding-left: 105px;
+    padding-right: 3em;
+    position: fixed;
+    text-align: center;
+}
+
+.redonda{
+    background-image: url(IMGs/HomeIMGs/Carinha.jpg);
+    width: 160px;
+    height: 160px;
+    border-radius: 100%;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.IMGredonda{
+    width: 160px;
+    height: 160px;
+}
+.LouieSmith{
+    text-decoration: none;
+    color: black;
+    display: block;
+}
+.Sem-Bola{
+ padding: 0;
+}
+.Sem-Bola >li{
+   list-style: none;
+}
+.Home{
+    text-decoration: none;
+    color: black;
+}
+.DivHome{
+    width: 39.11px;
+    margin-left: 42.5%;
+}
+
+.Collection{
+    text-decoration: none;
+    color: black;
+}
+
+.About-Me{
+    text-decoration: none;
+    color: black;
+}
+
+.My-Services{
+    text-decoration: none;
+    color: black;
+}
+.Blog{
+    text-decoration: none;
+    color: black;
+}
+
+.Contact{
+    text-decoration: none;
+    color: black;
+}
+.Section1{
+    background-color: #ccb78f;
+    margin-left:22%;
+    height: 32vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 0% 10%;
+}
+.Section2{
+    margin-left: 22%;
+    display: block;
+    unicode-bidi: isolate;  
+    display: flex;
+    padding: 5em 1.8em;
+    position: relative;
+}
+.MandadordDiv{
+    display: flex;
+    flex-wrap: wrap;
+}
+.MandadordDiv h3{
+    margin-bottom: 15px;
+    font-family: "poppins";
+}
+
+.subdiv{
+    font-family: "Montserrat", Arial, sans-serif;
+    margin-bottom: 100px;
+    width: 33%;
+}
+.subdiv>p{
+       color: #9FA19F;
+}
+.Section3{
+    margin-left: 22%;
+    width: 78%;
+    padding: 6em 0;
+    background-color: #242423;
+}
+.Titulo{
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    padding-left: 100px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.Titulo>p{
+    font-family: "Poppins";
+    margin: 20px 0;
+    font-size: 16px;
+    padding-left: 120px;
+    color: white;
+    width: 30%;
+ 
+}
+
+.IMGs{
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 52px 30px;
+}
+.Muie-Toca{
+    background-image: url(IMGs/HomeIMGs/Muie-de-toca.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Vermelho{
+    background-image: url(IMGs/HomeIMGs/Muie-vermehoSol.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-TocaNeve{
+    background-image: url(IMGs/HomeIMGs/Muie-toca-neve.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Deitada{
+    background-image: url(IMGs/HomeIMGs/Muie-deitada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Sentada{
+    background-image: url(IMGs/HomeIMGs/Muie-sentada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.Muie-SentadaCD{
+    background-image: url(IMGs/HomeIMGs/Muie-sentada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.Meses{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+.Meses>li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+     font-family: "Montserrat";
+    color:#ffffff80;
+}
+.Meses span{
+     display: inline-block;
+     color: #FFFFFF;
+     padding-left: 15vh;
+}
+.Meses>hr{
+    margin-bottom: 1%;
+    margin-top: 1%;
+    opacity: 33%;
+}
+#resto { 
+width: 30%;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+#resto>p { 
+    margin: 20px 0;
+}
+.Copyright{
+    color:#ffffff80;
+}
+.IMGGeral{
+width: 40px;
+height: 40px;
+}

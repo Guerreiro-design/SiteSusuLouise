@@ -1,0 +1,438 @@
+.header1{
+    height: 100%;
+    width: 22%;
+    padding-top: 45px;
+    padding-bottom: 45px;
+    padding-left: 105px;
+    padding-right: 3em;
+    position: fixed;
+    text-align: center;
+}
+
+.redonda{
+    background-image: url(IMGs/HomeIMGs/Carinha.jpg);
+    width: 160px;
+    height: 160px;
+    border-radius: 100%;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.IMGredonda{
+    width: 160px;
+    height: 160px;
+}
+.LouieSmith{
+    text-decoration: none;
+    color: black;
+    display: block;
+}
+.Sem-Bola{
+ padding: 0;
+}
+.Sem-Bola >li{
+   list-style: none;
+}
+.Home{
+    text-decoration: none;
+    color: black;
+}
+.DivHome{
+    width: 39.11px;
+    margin-left: 42.5%;
+}
+
+.Collection{
+    text-decoration: none;
+    color: black;
+}
+
+.About-Me{
+    text-decoration: none;
+    color: black;
+}
+
+.My-Services{
+    text-decoration: none;
+    color: black;
+}
+.Blog{
+    text-decoration: none;
+    color: black;
+}
+
+.Contact{
+    text-decoration: none;
+    color: black;
+}
+.Section1{
+    background-color: #ccb78f;
+    margin-left:22%;
+    height: 32vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 0% 10%;
+}
+.Section2{
+   display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    background-color: #fff;
+    padding: 60px 40px 60px 60px;
+    gap: 50px;
+}
+.Esquerda{
+    padding-left: 35%;
+flex-direction: column;
+ display: flex;
+ justify-content: center;
+}
+.IMG1, .IMG2, .IMG3, .IMG4, .IMG5, .IMG6, .IMG7, .IMG8{
+    width: 500px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:center;
+    margin-bottom: 7.5%;
+    margin-right: 25px;
+}
+.TXT-IMG{
+    display: flex;
+}
+.IMG1{background-image: url(IMGs/CollectionIMGs/Muie-de-toca.jpg);}
+.IMG2{background-image: url(IMGs/CollectionIMGs/Muie-vermehoSol.jpg);}
+.IMG3{background-image: url(IMGs/CollectionIMGs/Muie-toca-neve.jpg);}
+.IMG4{background-image: url(IMGs/CollectionIMGs/Muie-deitada.jpg);}
+.IMG5{background-image: url(IMGs/CollectionIMGs/Muie-sentada.jpg);}
+.IMG6{background-image: url(IMGs/CollectionIMGs/Muie-cidade.jpg);}
+.IMG7{background-image: url(IMGs/CollectionIMGs/Muie-Parapeito.jpg);}
+.IMG8{background-image: url(IMGs/CollectionIMGs/Muie-Piscina.jpg);}
+h3{
+    color: black;
+    font-family: "Poppins", Arial, sans-serif;;
+}
+
+.TXT h1{
+    color: black;
+    font-family: 'Poppins';
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.TXT p{
+    color: #999999;
+    line-height: 27px;
+    margin-bottom: 24px;
+    font-size: 15px;
+    font-weight: 500;
+}
+.ParteBaixo{
+    width: 50%;
+    display: block;
+}
+.ParteBaixo ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+.ParteBaixo li{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ccb78f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ParteBaixo p{
+    color: #ccb78f;
+}
+.seta-esquerda{
+    background-color: #ccb78f;
+}
+.seta-esquerda p{
+    color: white;
+}
+.seta-esquerda {
+    transform: rotate(180deg);
+}
+.Selecionador{
+    background-color: #ccb78f;
+}
+.Selecionador p{
+    color: white;
+}
+.Direita{
+    width: 300px;
+    min-width: 280px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+.ColetorDados{
+    display: flex;
+    border: 1px solid #ddd;
+    background: #fff;
+    height: 42px;
+}
+
+.inputador{
+    flex: 1;
+    border: none;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-family: "Montserrat", Arial, sans-serif; 
+    color: #999;
+    background: transparent;
+}
+.Pesquisa{
+    background: none;
+    border: none;
+    padding: 0 12px;
+    font-size: 16px;
+    color: #999;
+}
+.DireitaTXT1{
+     display: flex;
+    flex-direction: column;
+}
+.TitleDireita{
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+.ListaDireita{
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+.itensListaDireita{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    color: #555;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+.ArtigosPopulares{
+     display: flex;
+    gap: 14px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+.SpanChato{
+    color: #aaa;
+    font-size: 13px;
+}
+.InformacaoPupolar{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.IMGPopulosa{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.TXTPop{
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.4;
+}
+.BetaPopular{
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 12px;
+    color: #aaa;
+}
+.Widget{
+     display: flex;
+    flex-direction: column;
+}
+.TitleBear{
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+.CloudioTag{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.tag{
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #555;
+}
+.BearnewLetter{
+     background-color: #666;
+    padding: 28px 24px;
+}
+.BrancoTitulo{
+    color: #fff; 
+}
+.DstNovaLetra{
+     font-family: "Montserrat", Arial, sans-serif;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+.BearWidget{
+    display: flex;
+    flex-direction: column;
+}
+.TextoFinal{
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    color: #888;
+    line-height: 1.8;
+}
+.Section3{
+    margin-left: 22%;
+    width: 78%;
+    padding: 6em 0;
+    background-color: #242423;
+}
+.Titulo{
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    padding-left: 100px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.Titulo>p{
+    font-family: "Poppins";
+    margin: 20px 0;
+    font-size: 16px;
+    padding-left: 120px;
+    color: white;
+    width: 30%;
+ 
+}
+
+.IMGs{
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 52px 30px;
+}
+.Muie-Toca{
+    background-image: url(IMGs/HomeIMGs/Muie-de-toca.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Vermelho{
+    background-image: url(IMGs/HomeIMGs/Muie-vermehoSol.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-TocaNeve{
+    background-image: url(IMGs/HomeIMGs/Muie-toca-neve.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Deitada{
+    background-image: url(IMGs/HomeIMGs/Muie-deitada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Muie-Sentada{
+    background-image: url(IMGs/HomeIMGs/Muie-sentada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.Muie-SentadaCD{
+    background-image: url(IMGs/HomeIMGs/Muie-sentada.jpg);
+    width: 91.66px;
+    height: 100px;
+    overflow: hidden;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.Meses{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+.Meses>li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+     font-family: "Montserrat";
+    color:#ffffff80;
+}
+.Meses span{
+     display: inline-block;
+     color: #FFFFFF;
+     padding-left: 15vh;
+}
+.Meses>hr{
+    margin-bottom: 1%;
+    margin-top: 1%;
+    opacity: 33%;
+}
+#resto { 
+width: 30%;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+#resto>p { 
+    margin: 20px 0;
+}
+.Copyright{
+    color:#ffffff80;
+}
